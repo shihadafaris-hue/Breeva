@@ -3,13 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Breeva — Fair. Fast. Yours.</title>
+<title>Breeva</title>
 <style>
   :root{
     --blue:#2447ff;
     --blue-deep:#1a2fbf;
     --purple:#8b5cf6;
-    --white:#ffffff;
     --bg:#f6f7fb;
     --card:#ffffff;
     --text:#14162b;
@@ -40,7 +39,6 @@
   }
   a{text-decoration:none;color:inherit;}
   ul{list-style:none;}
-  img,svg{display:block;}
 
   header{
     position:sticky;top:0;z-index:100;
@@ -50,15 +48,10 @@
     backdrop-filter:blur(14px);
     border-bottom:1px solid var(--border);
   }
-  .logo{
-    display:flex;align-items:center;gap:10px;
-    font-weight:800;font-size:22px;letter-spacing:-0.5px;
-  }
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;letter-spacing:-0.5px;}
   .logo-mark{
-    width:34px;height:34px;border-radius:10px;
-    background:var(--grad);
-    display:flex;align-items:center;justify-content:center;
-    color:#fff;font-weight:800;font-size:16px;
+    width:34px;height:34px;border-radius:10px;background:var(--grad);
+    display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:16px;
     box-shadow:var(--shadow);
   }
   .nav-links{display:flex;gap:32px;align-items:center;}
@@ -66,56 +59,29 @@
   .nav-links a:hover{color:var(--text);}
   .nav-actions{display:flex;align-items:center;gap:14px;}
   .theme-toggle{
-    width:44px;height:44px;border-radius:50%;
-    border:1px solid var(--border);
-    background:var(--card);
-    display:flex;align-items:center;justify-content:center;
-    cursor:pointer;font-size:18px;
+    width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:var(--card);
+    display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:18px;
     transition:transform .2s ease, box-shadow .2s ease;
   }
   .theme-toggle:hover{transform:scale(1.08);box-shadow:var(--shadow);}
-  .btn{
-    padding:12px 24px;border-radius:999px;
-    font-weight:700;font-size:14.5px;
-    cursor:pointer;border:none;
-    transition:transform .2s ease, box-shadow .2s ease, opacity .2s ease;
-  }
+  .btn{padding:12px 24px;border-radius:999px;font-weight:700;font-size:14.5px;cursor:pointer;border:none;
+    transition:transform .2s ease, box-shadow .2s ease, opacity .2s ease;}
   .btn-primary{background:var(--grad);color:#fff;box-shadow:var(--shadow);}
   .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(36,71,255,0.25);}
   .btn-ghost{background:transparent;color:var(--text);border:1.5px solid var(--border);}
   .btn-ghost:hover{border-color:var(--blue);}
   @media(max-width:900px){.nav-links{display:none;}}
 
-  .hero{
-    padding:110px 6vw 90px;
-    display:flex;align-items:center;justify-content:space-between;gap:60px;
-    position:relative;
-  }
+  .hero{padding:110px 6vw 90px;display:flex;align-items:center;justify-content:space-between;gap:60px;position:relative;}
   .hero-text{max-width:560px;}
-  .pill{
-    display:inline-flex;align-items:center;gap:8px;
-    padding:8px 16px;border-radius:999px;
-    background:var(--grad-soft);
-    font-size:13px;font-weight:700;color:var(--blue);
-    margin-bottom:24px;
-  }
+  .pill{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:var(--grad-soft);
+    font-size:13px;font-weight:700;color:var(--blue);margin-bottom:24px;}
   [data-theme="dark"] .pill{color:#a9b6ff;}
-  .hero h1{
-    font-size:clamp(38px,5vw,58px);
-    line-height:1.08;font-weight:800;letter-spacing:-1.5px;
-    margin-bottom:22px;
-  }
-  .hero h1 span{
-    background:var(--grad);
-    -webkit-background-clip:text;background-clip:text;color:transparent;
-  }
-  .hero p{
-    font-size:18px;color:var(--muted);line-height:1.6;margin-bottom:34px;
-  }
+  .hero h1{font-size:clamp(38px,5vw,58px);line-height:1.08;font-weight:800;letter-spacing:-1.5px;margin-bottom:22px;}
+  .hero h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;}
+  .hero p{font-size:18px;color:var(--muted);line-height:1.6;margin-bottom:34px;}
   .hero-actions{display:flex;gap:16px;flex-wrap:wrap;}
-  .hero-visual{
-    position:relative;width:340px;height:640px;flex-shrink:0;
-  }
+  .hero-visual{position:relative;width:340px;height:640px;flex-shrink:0;}
   @media(max-width:1000px){
     .hero{flex-direction:column;text-align:center;padding-top:70px;}
     .hero-text{max-width:100%;}
@@ -123,98 +89,50 @@
     .hero-visual{width:280px;height:520px;}
   }
   .phone{
-    width:100%;height:100%;
-    border-radius:44px;
-    background:var(--card);
-    border:10px solid var(--text);
-    box-shadow:var(--shadow);
-    overflow:hidden;
-    position:relative;
-    animation:float 5s ease-in-out infinite;
+    width:100%;height:100%;border-radius:44px;background:var(--card);border:10px solid var(--text);
+    box-shadow:var(--shadow);overflow:hidden;position:relative;animation:float 5s ease-in-out infinite;
   }
   [data-theme="dark"] .phone{border-color:#2c2f4a;}
-  @keyframes float{
-    0%,100%{transform:translateY(0);}
-    50%{transform:translateY(-14px);}
-  }
-  .phone-header{
-    background:var(--grad);height:130px;
-    display:flex;flex-direction:column;justify-content:flex-end;
-    padding:16px;color:#fff;
-  }
-  .phone-header .avatar{
-    width:46px;height:46px;border-radius:50%;
-    background:rgba(255,255,255,0.3);border:2px solid #fff;margin-bottom:8px;
-  }
+  @keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-14px);}}
+  .phone-header{background:var(--grad);height:130px;display:flex;flex-direction:column;justify-content:flex-end;padding:16px;color:#fff;}
+  .phone-header .avatar{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,0.3);border:2px solid #fff;margin-bottom:8px;}
   .phone-body{padding:16px;display:flex;flex-direction:column;gap:12px;overflow-y:auto;height:calc(100% - 130px - 64px);}
   .phone-nav{
-    position:absolute;bottom:0;left:0;right:0;
-    height:64px;background:var(--card);
-    border-top:1px solid var(--border);
-    display:flex;align-items:center;justify-content:space-around;
-    font-size:20px;
+    position:absolute;bottom:0;left:0;right:0;height:64px;background:var(--card);border-top:1px solid var(--border);
+    display:flex;align-items:center;justify-content:space-around;font-size:20px;
   }
   .phone-nav span{cursor:pointer;transition:opacity .2s;}
 
   section{padding:100px 6vw;}
   .section-head{max-width:640px;margin:0 auto 60px;text-align:center;}
-  .section-tag{
-    font-size:13px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;
-    color:var(--blue);margin-bottom:14px;
-  }
+  .section-tag{font-size:13px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--blue);margin-bottom:14px;}
   [data-theme="dark"] .section-tag{color:#a9b6ff;}
-  .section-head h2{
-    font-size:clamp(28px,3.6vw,42px);font-weight:800;letter-spacing:-1px;margin-bottom:16px;
-  }
+  .section-head h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;letter-spacing:-1px;margin-bottom:16px;}
   .section-head p{color:var(--muted);font-size:17px;line-height:1.6;}
 
-  .grid{
-    display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-    gap:24px;max-width:1200px;margin:0 auto;
-  }
-  .card{
-    background:var(--card);border:1px solid var(--border);
-    border-radius:var(--radius);padding:32px;
-    transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
-  }
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;max-width:1200px;margin:0 auto;}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:32px;
+    transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;}
   .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent;}
-  .card .icon{
-    width:52px;height:52px;border-radius:14px;
-    background:var(--grad);color:#fff;
-    display:flex;align-items:center;justify-content:center;
-    font-size:24px;margin-bottom:20px;
-  }
+  .card .icon{width:52px;height:52px;border-radius:14px;background:var(--grad);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:20px;}
   .card h3{font-size:18px;font-weight:700;margin-bottom:10px;}
   .card p{font-size:14.5px;color:var(--muted);line-height:1.6;}
 
   .alt{background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
 
-  .mod-wrap{
-    max-width:1100px;margin:0 auto;
-    display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;
-  }
+  .mod-wrap{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
   @media(max-width:900px){.mod-wrap{grid-template-columns:1fr;}}
   .mod-steps{display:flex;flex-direction:column;gap:18px;}
-  .step{
-    display:flex;gap:16px;background:var(--card);border:1px solid var(--border);
-    padding:20px;border-radius:16px;
-  }
-  .step-num{
-    width:36px;height:36px;border-radius:50%;background:var(--grad);color:#fff;
-    display:flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0;
-  }
+  .step{display:flex;gap:16px;background:var(--card);border:1px solid var(--border);padding:20px;border-radius:16px;}
+  .step-num{width:36px;height:36px;border-radius:50%;background:var(--grad);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0;}
   .step h4{font-weight:700;margin-bottom:4px;}
   .step p{color:var(--muted);font-size:14px;line-height:1.5;}
 
   .pricing-wrap{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;max-width:1000px;margin:0 auto;}
-  .price-card{
-    background:var(--card);border:1px solid var(--border);border-radius:24px;
-    padding:40px;width:340px;position:relative;overflow:hidden;
-  }
-  .price-card.highlight{
-    border:none;background:var(--grad);color:#fff;transform:scale(1.03);
-    box-shadow:0 20px 50px rgba(36,71,255,0.3);
-  }
+  .price-card{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:40px;width:340px;position:relative;overflow:hidden;}
+  .price-card.highlight{border:none;background:var(--grad);color:#fff;transform:scale(1.03);box-shadow:0 20px 50px rgba(36,71,255,0.3);}
   .price-card.highlight .muted{color:rgba(255,255,255,0.8);}
   .price-card.highlight ul li::before{color:#fff;}
   .price-tag{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px;opacity:.85;}
@@ -228,74 +146,49 @@
   .price-card.highlight .btn-primary{background:#fff;color:var(--blue-deep);box-shadow:none;}
 
   .roadmap{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;max-width:900px;margin:0 auto;}
-  .chip{
-    padding:12px 20px;border-radius:999px;border:1px solid var(--border);
-    background:var(--card);font-size:14px;font-weight:600;color:var(--muted);
-    transition:all .2s ease;cursor:pointer;
-  }
+  .chip{padding:12px 20px;border-radius:999px;border:1px solid var(--border);background:var(--card);
+    font-size:14px;font-weight:600;color:var(--muted);transition:all .2s ease;cursor:pointer;}
   .chip:hover{background:var(--grad);color:#fff;border-color:transparent;transform:translateY(-2px);}
   .chip.voted{background:var(--grad);color:#fff;border-color:transparent;}
   .vote-count{font-weight:800;margin-left:4px;}
 
-  .cta{
-    text-align:center;background:var(--grad);color:#fff;border-radius:32px;
-    max-width:1100px;margin:0 auto;padding:80px 40px;position:relative;overflow:hidden;
-  }
+  .cta{text-align:center;background:var(--grad);color:#fff;border-radius:32px;max-width:1100px;margin:0 auto;padding:80px 40px;position:relative;overflow:hidden;}
   .cta h2{font-size:clamp(28px,4vw,42px);font-weight:800;margin-bottom:16px;letter-spacing:-1px;}
   .cta p{font-size:17px;opacity:.9;margin-bottom:34px;}
   .cta .btn-primary{background:#fff;color:var(--blue-deep);box-shadow:none;}
   .cta .btn-ghost{border-color:rgba(255,255,255,0.5);color:#fff;}
 
   footer{padding:60px 6vw 40px;border-top:1px solid var(--border);}
-  .footer-top{
-    display:flex;justify-content:space-between;flex-wrap:wrap;gap:40px;
-    max-width:1200px;margin:0 auto 40px;
-  }
+  .footer-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:40px;max-width:1200px;margin:0 auto 40px;}
   .footer-col h5{font-size:14px;font-weight:800;margin-bottom:16px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);}
   .footer-col a{display:block;font-size:14.5px;color:var(--text);margin-bottom:10px;opacity:.85;cursor:pointer;}
   .footer-col a:hover{opacity:1;color:var(--blue);}
-  .footer-bottom{
-    max-width:1200px;margin:0 auto;padding-top:24px;border-top:1px solid var(--border);
-    display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
-    font-size:13.5px;color:var(--muted);
-  }
+  .footer-bottom{max-width:1200px;margin:0 auto;padding-top:24px;border-top:1px solid var(--border);
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13.5px;color:var(--muted);}
 
   .fade-up{opacity:0;transform:translateY(30px);transition:opacity .7s ease, transform .7s ease;}
   .fade-up.show{opacity:1;transform:translateY(0);}
 
-  .modal-overlay{
-    position:fixed;inset:0;background:rgba(10,10,20,0.55);
-    display:none;align-items:center;justify-content:center;z-index:1000;
-    padding:20px;backdrop-filter:blur(4px);
-  }
+  .modal-overlay{position:fixed;inset:0;background:rgba(10,10,20,0.55);display:none;align-items:center;justify-content:center;
+    z-index:1000;padding:20px;backdrop-filter:blur(4px);}
   .modal-overlay.active{display:flex;}
-  .modal-box{
-    background:var(--card);border-radius:24px;padding:36px;
-    max-width:420px;width:100%;box-shadow:var(--shadow);
-    position:relative;max-height:85vh;overflow-y:auto;
-  }
+  .modal-box{background:var(--card);border-radius:24px;padding:36px;max-width:420px;width:100%;box-shadow:var(--shadow);
+    position:relative;max-height:85vh;overflow-y:auto;}
   .modal-box h3{font-size:22px;font-weight:800;margin-bottom:8px;}
   .modal-box p.sub{color:var(--muted);font-size:14px;margin-bottom:22px;}
-  .modal-close{
-    position:absolute;top:18px;right:18px;background:var(--bg);
-    border:none;width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:16px;
-  }
-  .modal-box input,.modal-box textarea{
-    width:100%;padding:12px 14px;border-radius:12px;border:1.5px solid var(--border);
-    background:var(--bg);color:var(--text);font-size:14px;margin-bottom:14px;font-family:inherit;
-  }
-  .modal-box input:focus,.modal-box textarea:focus{outline:none;border-color:var(--blue);}
+  .modal-close{position:absolute;top:18px;right:18px;background:var(--bg);border:none;width:32px;height:32px;
+    border-radius:50%;cursor:pointer;font-size:16px;}
+  .modal-box input{width:100%;padding:12px 14px;border-radius:12px;border:1.5px solid var(--border);
+    background:var(--bg);color:var(--text);font-size:14px;margin-bottom:14px;font-family:inherit;}
+  .modal-box input:focus{outline:none;border-color:var(--blue);}
   .modal-box .btn{width:100%;}
   .modal-switch{text-align:center;font-size:13.5px;color:var(--muted);margin-top:14px;}
   .modal-switch a{color:var(--blue);font-weight:700;cursor:pointer;}
   .modal-legal p{font-size:14px;color:var(--muted);line-height:1.7;margin-bottom:12px;}
 
   .toast-wrap{position:fixed;bottom:24px;right:24px;z-index:2000;display:flex;flex-direction:column;gap:10px;}
-  .toast{
-    background:var(--text);color:var(--bg);padding:14px 20px;border-radius:12px;
-    font-size:14px;font-weight:600;box-shadow:var(--shadow);
-    animation:toastIn .3s ease, toastOut .3s ease 2.7s forwards;
-  }
+  .toast{background:var(--text);color:var(--bg);padding:14px 20px;border-radius:12px;font-size:14px;font-weight:600;
+    box-shadow:var(--shadow);animation:toastIn .3s ease, toastOut .3s ease 2.7s forwards;}
   @keyframes toastIn{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
   @keyframes toastOut{to{opacity:0;transform:translateY(10px);}}
 
@@ -319,10 +212,8 @@
   .notif-row{display:flex;gap:10px;padding:8px;font-size:12px;border-bottom:1px solid var(--border);}
   .notif-row .post-avatar{width:28px;height:28px;flex-shrink:0;}
 
-  .create-opt{
-    display:flex;align-items:center;gap:10px;padding:14px;border-radius:14px;
-    background:var(--bg);border:1px solid var(--border);cursor:pointer;font-size:13px;font-weight:600;margin-bottom:10px;
-  }
+  .create-opt{display:flex;align-items:center;gap:10px;padding:14px;border-radius:14px;background:var(--bg);
+    border:1px solid var(--border);cursor:pointer;font-size:13px;font-weight:600;margin-bottom:10px;}
   .create-opt:hover{border-color:var(--blue);}
 
   .profile-view{text-align:center;padding:10px;}
@@ -338,33 +229,31 @@
 <header>
   <div class="logo"><div class="logo-mark">B</div>Breeva</div>
   <nav class="nav-links">
-    <a onclick="scrollToSection('features')">Features</a>
-    <a onclick="scrollToSection('moderation')">Fair Moderation</a>
-    <a onclick="scrollToSection('plus')">Breeva Plus</a>
-    <a onclick="scrollToSection('roadmap')">Roadmap</a>
+    <a onclick="scrollToSection('features')">What it does</a>
+    <a onclick="scrollToSection('moderation')">Moderation</a>
+    <a onclick="scrollToSection('plus')">Plus</a>
+    <a onclick="scrollToSection('roadmap')">What's coming</a>
   </nav>
   <div class="nav-actions">
     <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
-    <button class="btn btn-ghost" onclick="openModal('login')">Log In</button>
-    <button class="btn btn-primary" onclick="openModal('signup')">Sign Up</button>
+    <button class="btn btn-ghost" onclick="openModal('login')">Log in</button>
+    <button class="btn btn-primary" onclick="openModal('signup')">Sign up</button>
   </div>
 </header>
 
 <section class="hero">
   <div class="hero-text fade-up show">
-    <div class="pill">✨ Now in early access</div>
-    <h1>Social media that finally feels <span>fair.</span></h1>
-    <p>Breeva combines the speed and simplicity you're used to with a moderation system that treats every user with context, not judgment. Fast, modern, and built on trust.</p>
+    <div class="pill">✨ early access is open</div>
+    <h1>Social media, but actually <span>fair.</span></h1>
+    <p>Breeva's got the stuff you already know how to use, plus a moderation system that actually looks at context before dropping the hammer. Fast, clean, no drama.</p>
     <div class="hero-actions">
-      <button class="btn btn-primary" onclick="openModal('signup')">Get Started Free</button>
-      <button class="btn btn-ghost" onclick="scrollToSection('features')">See How It Works</button>
+      <button class="btn btn-primary" onclick="openModal('signup')">Join free</button>
+      <button class="btn btn-ghost" onclick="scrollToSection('features')">See what's inside</button>
     </div>
   </div>
   <div class="hero-visual fade-up show">
     <div class="phone">
-      <div class="phone-header">
-        <div class="avatar"></div>
-      </div>
+      <div class="phone-header"><div class="avatar"></div></div>
       <div class="phone-body" id="phoneBody"></div>
       <div class="phone-nav">
         <span data-tab="home" onclick="switchTab('home')">🏠</span>
@@ -379,50 +268,50 @@
 
 <section id="features" class="alt">
   <div class="section-head fade-up">
-    <div class="section-tag">Core Experience</div>
-    <h2>Everything you need. Nothing you don't.</h2>
-    <p>A minimal, premium interface built for fast, intuitive navigation from day one.</p>
+    <div class="section-tag">The basics</div>
+    <h2>Everything you'd expect, done right</h2>
+    <p>No clutter, no confusing menus, just a clean app that gets out of your way.</p>
   </div>
   <div class="grid">
-    <div class="card fade-up"><div class="icon">🏠</div><h3>Home Feed</h3><p>Modern card-based posts from friends with likes, comments, shares, and reactions.</p></div>
-    <div class="card fade-up"><div class="icon">📸</div><h3>Stories</h3><p>Photos and videos that disappear over time, with view counts, reactions, and replies.</p></div>
-    <div class="card fade-up"><div class="icon">💬</div><h3>Messaging</h3><p>Typing indicators, read receipts, reactions, pinned chats, and rich media sharing.</p></div>
-    <div class="card fade-up"><div class="icon">🔔</div><h3>Notifications</h3><p>Organized, easy-to-read alerts for likes, comments, requests, and replies.</p></div>
-    <div class="card fade-up"><div class="icon">👤</div><h3>Custom Profiles</h3><p>Themes, colors, backgrounds, badges — make your profile truly yours.</p></div>
-    <div class="card fade-up"><div class="icon">🔒</div><h3>Privacy Controls</h3><p>Private accounts, message controls, hidden activity, and story visibility settings.</p></div>
+    <div class="card fade-up"><div class="icon">🏠</div><h3>Home feed</h3><p>Friend posts, photos, and text updates in a clean scroll — like, comment, share, done.</p></div>
+    <div class="card fade-up"><div class="icon">📸</div><h3>Stories</h3><p>Post something, it disappears after a while. Views, reactions, replies, all built in.</p></div>
+    <div class="card fade-up"><div class="icon">💬</div><h3>Chats</h3><p>Typing indicators, read receipts, reactions, pinned convos, and easy media sharing.</p></div>
+    <div class="card fade-up"><div class="icon">🔔</div><h3>Notifications</h3><p>One clean list for likes, comments, friend requests, and replies, no digging around.</p></div>
+    <div class="card fade-up"><div class="icon">👤</div><h3>Your profile</h3><p>Pick your colors, backgrounds, badges. Make it look like yours.</p></div>
+    <div class="card fade-up"><div class="icon">🔒</div><h3>Privacy</h3><p>Go private, control who can message you, hide your activity, your call.</p></div>
   </div>
 </section>
 
 <section id="moderation">
   <div class="section-head fade-up">
-    <div class="section-tag">What Makes Us Different</div>
-    <h2>A fair moderation system</h2>
-    <p>Instead of instant punishment, Breeva reviews context before taking action — so every user feels treated fairly.</p>
+    <div class="section-tag">Why Breeva's different</div>
+    <h2>Getting reported doesn't mean getting nuked</h2>
+    <p>Most apps ban first and ask questions later. We don't do that.</p>
   </div>
   <div class="mod-wrap">
     <div class="mod-steps fade-up">
       <div class="step">
         <div class="step-num">1</div>
-        <div><h4>Report Submitted</h4><p>Spam, harassment, bullying, inappropriate content, or fake accounts — flagged by the community.</p></div>
+        <div><h4>Someone reports something</h4><p>Spam, harassment, fake accounts, whatever, the community flags it.</p></div>
       </div>
       <div class="step">
         <div class="step-num">2</div>
-        <div><h4>Context Review</h4><p>Every report is reviewed with full context before any action is taken.</p></div>
+        <div><h4>We actually look at it</h4><p>Full context gets reviewed before anything happens to the account.</p></div>
       </div>
       <div class="step">
         <div class="step-num">3</div>
-        <div><h4>Fair Action</h4><p>Warnings, content review, or temporary restrictions — matched to the situation.</p></div>
+        <div><h4>The response fits the situation</h4><p>Could be a warning, a content review, or a temporary limit, not an instant ban.</p></div>
       </div>
       <div class="step">
         <div class="step-num">4</div>
-        <div><h4>Appeals System</h4><p>Users can always appeal a decision they believe was made unfairly.</p></div>
+        <div><h4>You can appeal it</h4><p>Think it was wrong? Say so. There's an actual process for that.</p></div>
       </div>
     </div>
     <div class="fade-up">
       <div class="card" style="padding:44px;">
         <div class="icon">⚖️</div>
-        <h3>Trust by design</h3>
-        <p>Breeva was built around one idea: moderation should feel human. That means transparency at every step, clear communication, and a system that respects users instead of silencing them.</p>
+        <h3>Trust, not just rules</h3>
+        <p>We built this because getting auto-banned for no reason sucks. Every decision gets a human look and a way to push back if it's wrong.</p>
       </div>
     </div>
   </div>
@@ -430,78 +319,78 @@
 
 <section class="alt">
   <div class="section-head fade-up">
-    <div class="section-tag">Design</div>
-    <h2>Premium by default</h2>
-    <p>Deep blues, soft purple accents, and clean gradients — fully supported in light and dark mode.</p>
+    <div class="section-tag">Look and feel</div>
+    <h2>Built to feel premium</h2>
+    <p>Deep blues, soft purples, clean gradients. Light or dark, it looks intentional either way.</p>
   </div>
   <div class="grid">
-    <div class="card fade-up"><div class="icon">🎨</div><h3>Modern Color Palette</h3><p>Deep blue and purple accents on white or dark gray, with soft gradients throughout.</p></div>
-    <div class="card fade-up"><div class="icon">🌗</div><h3>Full Dark Mode</h3><p>A dark experience that feels just as premium and intentional as light mode.</p></div>
-    <div class="card fade-up"><div class="icon">🎬</div><h3>Smooth Animations</h3><p>Button feedback, screen transitions, and loading effects that feel alive without distracting.</p></div>
+    <div class="card fade-up"><div class="icon">🎨</div><h3>Color palette</h3><p>Deep blue and purple accents over white or dark gray, with soft gradients running through it.</p></div>
+    <div class="card fade-up"><div class="icon">🌗</div><h3>Dark mode</h3><p>Fully supported, not an afterthought, looks just as good as light mode.</p></div>
+    <div class="card fade-up"><div class="icon">🎬</div><h3>Smooth animations</h3><p>Buttons, transitions, loading, all snappy, none of it gets in your way.</p></div>
   </div>
 </section>
 
 <section id="plus">
   <div class="section-head fade-up">
-    <div class="section-tag">Go Further</div>
+    <div class="section-tag">Want more?</div>
     <h2>Breeva Plus</h2>
-    <p>Premium customization, early access, and enhanced privacy for members who want more.</p>
+    <p>Extra customization, early access to new stuff, and more room for your files.</p>
   </div>
   <div class="pricing-wrap">
     <div class="price-card fade-up">
       <div class="price-tag">Free</div>
-      <div class="price-amt">$0<span>/month</span></div>
-      <div class="muted">Everything you need to get started.</div>
+      <div class="price-amt">$0<span>/mo</span></div>
+      <div class="muted">Everything you need to get going.</div>
       <ul>
         <li>Core social features</li>
         <li>Standard privacy controls</li>
         <li>Basic profile customization</li>
-        <li>Fair moderation system</li>
+        <li>Fair moderation, always</li>
       </ul>
-      <button class="btn btn-ghost" onclick="openModal('signup')">Get Started</button>
+      <button class="btn btn-ghost" onclick="openModal('signup')">Get started</button>
     </div>
     <div class="price-card highlight fade-up">
       <div class="price-tag">Breeva Plus</div>
-      <div class="price-amt">$6.99<span>/month</span></div>
-      <div class="muted">The full premium experience.</div>
+      <div class="price-amt">$6.99<span>/mo</span></div>
+      <div class="muted">The full package.</div>
       <ul>
-        <li>Custom profile themes & app themes</li>
-        <li>Premium badges & exclusive icons</li>
+        <li>Custom profile & app themes</li>
+        <li>Premium badges & icons</li>
         <li>Advanced privacy options</li>
-        <li>Higher upload limits & extra storage</li>
+        <li>More upload room & storage</li>
         <li>Early access to new features</li>
       </ul>
-      <button class="btn btn-primary" onclick="subscribe()">Upgrade to Plus</button>
+      <button class="btn btn-primary" onclick="subscribe()">Upgrade</button>
     </div>
   </div>
 </section>
 
 <section id="roadmap" class="alt">
   <div class="section-head fade-up">
-    <div class="section-tag">What's Next</div>
-    <h2>Built to grow</h2>
-    <p>Breeva's first version focuses on the essentials — here's what's coming after.</p>
+    <div class="section-tag">What's next</div>
+    <h2>Vote on what we build next</h2>
+    <p>Tap one you want, we're actually watching these.</p>
   </div>
   <div class="roadmap fade-up">
-    <div class="chip" onclick="voteChip(this)">Group Chats <span class="vote-count">0</span></div>
-    <div class="chip" onclick="voteChip(this)">Voice Messages <span class="vote-count">0</span></div>
-    <div class="chip" onclick="voteChip(this)">Video Calling <span class="vote-count">0</span></div>
+    <div class="chip" onclick="voteChip(this)">Group chats <span class="vote-count">0</span></div>
+    <div class="chip" onclick="voteChip(this)">Voice messages <span class="vote-count">0</span></div>
+    <div class="chip" onclick="voteChip(this)">Video calls <span class="vote-count">0</span></div>
     <div class="chip" onclick="voteChip(this)">Communities <span class="vote-count">0</span></div>
-    <div class="chip" onclick="voteChip(this)">Creator Tools <span class="vote-count">0</span></div>
-    <div class="chip" onclick="voteChip(this)">Content Subscriptions <span class="vote-count">0</span></div>
+    <div class="chip" onclick="voteChip(this)">Creator tools <span class="vote-count">0</span></div>
+    <div class="chip" onclick="voteChip(this)">Content subs <span class="vote-count">0</span></div>
     <div class="chip" onclick="voteChip(this)">Events <span class="vote-count">0</span></div>
-    <div class="chip" onclick="voteChip(this)">Advanced Moderation Tools <span class="vote-count">0</span></div>
-    <div class="chip" onclick="voteChip(this)">AI Assistance <span class="vote-count">0</span></div>
+    <div class="chip" onclick="voteChip(this)">Better mod tools <span class="vote-count">0</span></div>
+    <div class="chip" onclick="voteChip(this)">AI features <span class="vote-count">0</span></div>
   </div>
 </section>
 
 <section>
   <div class="cta fade-up">
-    <h2>Join Breeva today</h2>
-    <p>Fast. Fair. Premium. The social platform built on trust.</p>
+    <h2>Come check it out</h2>
+    <p>Fast, fair, and actually built for you.</p>
     <div class="hero-actions" style="justify-content:center;">
-      <button class="btn btn-primary" onclick="openModal('signup')">Create Free Account</button>
-      <button class="btn btn-ghost" onclick="scrollToSection('features')">Learn More</button>
+      <button class="btn btn-primary" onclick="openModal('signup')">Make an account</button>
+      <button class="btn btn-ghost" onclick="scrollToSection('features')">Tell me more</button>
     </div>
   </div>
 </section>
@@ -510,30 +399,30 @@
   <div class="footer-top">
     <div class="footer-col">
       <div class="logo" style="margin-bottom:8px;"><div class="logo-mark">B</div>Breeva</div>
-      <p class="muted" style="max-width:240px;">A modern social platform built on trust, fairness, and community.</p>
+      <p class="muted" style="max-width:240px;">A social app built around trust and actually treating people fairly.</p>
     </div>
     <div class="footer-col">
       <h5>Product</h5>
-      <a onclick="scrollToSection('features')">Features</a>
+      <a onclick="scrollToSection('features')">What it does</a>
       <a onclick="scrollToSection('moderation')">Moderation</a>
       <a onclick="scrollToSection('plus')">Breeva Plus</a>
     </div>
     <div class="footer-col">
       <h5>Company</h5>
-      <a onclick="showToast('About page coming soon')">About</a>
-      <a onclick="showToast('Careers page coming soon')">Careers</a>
-      <a onclick="showToast('Press page coming soon')">Press</a>
+      <a onclick="showToast('This page is coming soon')">About</a>
+      <a onclick="showToast('This page is coming soon')">Careers</a>
+      <a onclick="showToast('This page is coming soon')">Press</a>
     </div>
     <div class="footer-col">
       <h5>Legal</h5>
-      <a onclick="openModal('privacy')">Privacy Policy</a>
-      <a onclick="openModal('terms')">Terms of Service</a>
-      <a onclick="openModal('guidelines')">Community Guidelines</a>
+      <a onclick="openModal('privacy')">Privacy policy</a>
+      <a onclick="openModal('terms')">Terms of service</a>
+      <a onclick="openModal('guidelines')">Community guidelines</a>
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© 2026 Breeva. All rights reserved.</span>
-    <span>Made with fairness, in mind.</span>
+    <span>© 2026 Breeva</span>
+    <span>Built to be fair.</span>
   </div>
 </footer>
 
@@ -541,7 +430,6 @@
 <div class="toast-wrap" id="toastWrap"></div>
 
 <script>
-  /* ---------- Theme ---------- */
   const themeToggle = document.getElementById('themeToggle');
   const root = document.documentElement;
   const saved = localStorage.getItem('breeva-theme');
@@ -552,13 +440,11 @@
     else{ root.setAttribute('data-theme','dark'); themeToggle.textContent = '☀️'; localStorage.setItem('breeva-theme','dark'); }
   });
 
-  /* ---------- Scroll fade-in ---------- */
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('show'); } });
   }, { threshold: 0.15 });
   document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
 
-  /* ---------- Toast ---------- */
   function showToast(msg){
     const wrap = document.getElementById('toastWrap');
     const t = document.createElement('div');
@@ -568,12 +454,10 @@
     setTimeout(()=> t.remove(), 3000);
   }
 
-  /* ---------- Smooth scroll ---------- */
   function scrollToSection(id){
     document.getElementById(id)?.scrollIntoView({behavior:'smooth'});
   }
 
-  /* ---------- Modal system ---------- */
   const overlay = document.getElementById('modalOverlay');
   const box = document.getElementById('modalBox');
 
@@ -583,9 +467,9 @@
   function openModal(type){
     if(type === 'signup') box.innerHTML = authTemplate('signup');
     else if(type === 'login') box.innerHTML = authTemplate('login');
-    else if(type === 'privacy') box.innerHTML = legalTemplate('Privacy Policy', 'Breeva only collects what it needs to run your account: profile info, content you post, and basic usage data. You control visibility of your activity, stories, and messages at all times. We never sell your personal data.');
-    else if(type === 'terms') box.innerHTML = legalTemplate('Terms of Service', 'By using Breeva you agree to treat other users with respect, avoid posting harmful or illegal content, and accept that reports are reviewed fairly with context before any action is taken. Accounts that violate guidelines may receive warnings, restrictions, or be subject to appeal.');
-    else if(type === 'guidelines') box.innerHTML = legalTemplate('Community Guidelines', 'Be respectful. No harassment, bullying, spam, or fake accounts. Report content that breaks these rules — every report goes through a fair review process before any action is taken.');
+    else if(type === 'privacy') box.innerHTML = legalTemplate('Privacy policy', 'We only collect what we need to run your account: your profile info, what you post, and basic usage data. You control who sees your activity, stories, and messages. We do not sell your data.');
+    else if(type === 'terms') box.innerHTML = legalTemplate('Terms of service', 'Using Breeva means treating other people decently, not posting anything harmful or illegal, and understanding reports get reviewed with context before anything happens to your account. Breaking the rules can mean a warning, a restriction, or a chance to appeal.');
+    else if(type === 'guidelines') box.innerHTML = legalTemplate('Community guidelines', 'Be decent to people. No harassment, bullying, spam, or fake accounts. If someone breaks these rules, report it, every report gets reviewed fairly before anything happens.');
     overlay.classList.add('active');
   }
 
@@ -593,16 +477,16 @@
     const isSignup = type === 'signup';
     return `
       <button class="modal-close" onclick="closeModal()">✕</button>
-      <h3>${isSignup ? 'Create your account' : 'Welcome back'}</h3>
-      <p class="sub">${isSignup ? 'Join Breeva — fast, fair, premium.' : 'Log in to continue to Breeva.'}</p>
+      <h3>${isSignup ? 'Make an account' : 'Welcome back'}</h3>
+      <p class="sub">${isSignup ? 'Takes about 30 seconds.' : 'Log back in to Breeva.'}</p>
       <form onsubmit="submitAuth(event,'${type}')">
         ${isSignup ? '<input type="text" placeholder="Username" required>' : ''}
         <input type="email" placeholder="Email" required>
         <input type="password" placeholder="Password" required>
-        <button type="submit" class="btn btn-primary">${isSignup ? 'Sign Up' : 'Log In'}</button>
+        <button type="submit" class="btn btn-primary">${isSignup ? 'Sign up' : 'Log in'}</button>
       </form>
       <div class="modal-switch">
-        ${isSignup ? "Already have an account? <a onclick=\"openModal('login')\">Log in</a>" : "New to Breeva? <a onclick=\"openModal('signup')\">Sign up</a>"}
+        ${isSignup ? "Already have one? <a onclick=\"openModal('login')\">Log in</a>" : "New here? <a onclick=\"openModal('signup')\">Sign up</a>"}
       </div>
     `;
   }
@@ -619,15 +503,13 @@
   function submitAuth(e, type){
     e.preventDefault();
     closeModal();
-    showToast(type === 'signup' ? 'Account created — welcome to Breeva!' : 'Logged in successfully!');
+    showToast(type === 'signup' ? 'You are in, welcome to Breeva' : 'Logged in');
   }
 
-  /* ---------- Pricing ---------- */
   function subscribe(){
-    showToast('Welcome to Breeva Plus! ✨');
+    showToast('You are on Breeva Plus now ✨');
   }
 
-  /* ---------- Roadmap voting ---------- */
   function voteChip(el){
     const countEl = el.querySelector('.vote-count');
     let count = parseInt(countEl.textContent, 10);
@@ -639,7 +521,6 @@
     countEl.textContent = count;
   }
 
-  /* ---------- Phone mock: tabs + feed interactions ---------- */
   const postState = {
     p1:{liked:false, likes:24, comments:3},
     p2:{liked:false, likes:12, comments:1},
@@ -655,7 +536,7 @@
           <div class="post-avatar"></div>
           <div class="post-meta"><b>friend_${id}</b><span>2h ago</span></div>
         </div>
-        <div class="post-text">Just tried the new update — feels so smooth 🚀</div>
+        <div class="post-text">just tried the new update, feels way smoother now</div>
         <div class="post-actions">
           <button class="${s.liked?'liked':''}" onclick="toggleLike('${id}')">${s.liked?'❤️':'🤍'} ${s.likes}</button>
           <button onclick="addComment('${id}')">💬 ${s.comments}</button>
@@ -678,30 +559,30 @@
     showToast('Comment added');
   }
   function shareContent(id){
-    showToast('Post shared to your story');
+    showToast('Shared to your story');
   }
   function reportContent(id){
-    showToast('Report submitted — reviewed with context before any action');
+    showToast('Report sent, we will review it with context before doing anything');
   }
 
   function renderChats(){
     return ['Alex','Sam','Jordan'].map(n=>`
       <div class="chat-row" onclick="showToast('Opening chat with ${n}')">
         <div class="post-avatar"></div>
-        <div><b>${n}</b><span>Typing...</span></div>
+        <div><b>${n}</b><span>typing...</span></div>
       </div>`).join('');
   }
 
   function renderCreate(){
     return `
-      <div class="create-opt" onclick="showToast('Opening camera for a post')">📷 New Post</div>
-      <div class="create-opt" onclick="showToast('Opening story camera')">📸 New Story</div>
-      <div class="create-opt" onclick="showToast('Starting a live moment')">🎬 Go Live</div>
+      <div class="create-opt" onclick="showToast('Opening camera')">📷 New post</div>
+      <div class="create-opt" onclick="showToast('Opening story camera')">📸 New story</div>
+      <div class="create-opt" onclick="showToast('Starting live')">🎬 Go live</div>
     `;
   }
 
   function renderNotifications(){
-    return ['Sam liked your post','New friend request from Jordan','Alex replied to your story'].map(t=>`
+    return ['Sam liked your post','Jordan sent a friend request','Alex replied to your story'].map(t=>`
       <div class="notif-row"><div class="post-avatar"></div><div>${t}</div></div>`).join('');
   }
 
@@ -712,10 +593,10 @@
         <h4>you</h4>
         <span>@your_username</span>
         <div class="profile-stats">
-          <div><b>128</b>Friends</div>
-          <div><b>54</b>Posts</div>
+          <div><b>128</b>friends</div>
+          <div><b>54</b>posts</div>
         </div>
-        <button class="btn btn-ghost" style="width:100%;" onclick="showToast('Opening profile customization')">Edit Profile</button>
+        <button class="btn btn-ghost" style="width:100%;" onclick="showToast('Opening profile settings')">Edit profile</button>
       </div>
     `;
   }
